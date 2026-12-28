@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="700" height="700" viewBox="0 0 700 700">
+<g inkscape:groupmode="layer" inkscape:label="hidden_arcs" id="layer_hidden_arcs">
+  <path id="great_circle_xy_back_1" d="M 544.8719,267.6436 C 466.0536,234.3335 347.5172,224.3688 244.5361,242.3961 C 141.5549,260.4234 74.4094,302.8924 74.4094,350.0000" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="3.5,3.5"/>
+  <path id="great_circle_xy_back_2" d="M 625.5906,350.0000 C 625.5906,319.1103 596.5552,289.4858 544.8719,267.6436" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="3.5,3.5"/>
+  <path id="great_circle_xz_back_1" d="M 457.2823,603.8516 C 367.4353,641.8226 246.5680,558.9510 187.3176,418.7526 C 128.0672,278.5542 152.8706,134.1194 242.7177,96.1484" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="3.5,3.5"/>
+  <path id="great_circle_yz_back_1" d="M 242.7177,603.8516 C 332.5647,641.8226 453.4320,558.9510 512.6824,418.7526 C 571.9328,278.5542 547.1294,134.1194 457.2823,96.1484" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="3.5,3.5"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="axes" id="layer_axes">
+  <path id="x_axis_outer_back" d="M 50.4551,223.4068 L 96.1484,242.7177" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round"/>
+  <path id="x_axis_occluded" d="M 96.1484,242.7177 L 155.1281,267.6436" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="3.5,3.5"/>
+  <path id="x_axis_visible" d="M 155.1281,267.6436 L 649.5449,476.5932" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round"/>
+  <path id="y_axis_outer_back" d="M 649.5449,223.4068 L 603.8516,242.7177" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round"/>
+  <path id="y_axis_occluded" d="M 603.8516,242.7177 L 544.8719,267.6436" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="3.5,3.5"/>
+  <path id="y_axis_visible" d="M 544.8719,267.6436 L 50.4551,476.5932" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round"/>
+  <path id="z_axis_outer_back" d="M 350.0000,675.1969 L 350.0000,625.5906" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round"/>
+  <path id="z_axis_occluded" d="M 350.0000,625.5906 L 350.0000,599.7699" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="3.5,3.5"/>
+  <path id="z_axis_visible" d="M 350.0000,599.7699 L 350.0000,24.8031" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="front_arcs" id="layer_front_arcs">
+  <path id="great_circle_xy_front_1" d="M 74.4094,350.0000 C 74.4094,414.3244 197.7955,466.4696 350.0000,466.4696 C 502.2045,466.4696 625.5906,414.3244 625.5906,350.0000" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round"/>
+  <path id="great_circle_xz_front_1" d="M 544.8719,432.3564 C 544.8719,516.3110 511.9644,580.7420 457.2823,603.8516" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round"/>
+  <path id="great_circle_xz_front_2" d="M 242.7177,96.1484 C 302.5681,70.8545 379.2568,98.8829 442.3817,169.1222 C 505.5066,239.3614 544.8719,340.4668 544.8719,432.3564" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round"/>
+  <path id="great_circle_yz_front_1" d="M 155.1281,432.3564 C 155.1281,516.3110 188.0356,580.7420 242.7177,603.8516" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round"/>
+  <path id="great_circle_yz_front_2" d="M 457.2823,96.1484 C 397.4319,70.8545 320.7432,98.8829 257.6183,169.1222 C 194.4934,239.3614 155.1281,340.4668 155.1281,432.3564" fill="none" stroke="#111" stroke-width="1.35" stroke-linecap="round"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="silhouette" id="layer_silhouette">
+  <circle id="sphere_silhouette" cx="350.0000" cy="350.0000" r="275.5906" fill="none" stroke="#111" stroke-width="2.35"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="points" id="layer_points">
+  <circle id="x_axis_plus_surface_point" cx="544.8719" cy="432.3564" r="3.2" fill="#111"/>
+  <circle id="x_axis_minus_surface_point" cx="155.1281" cy="267.6436" r="3.2" fill="#111"/>
+  <circle id="y_axis_plus_surface_point" cx="544.8719" cy="267.6436" r="3.2" fill="#111"/>
+  <circle id="y_axis_minus_surface_point" cx="155.1281" cy="432.3564" r="3.2" fill="#111"/>
+  <circle id="z_axis_plus_surface_point" cx="350.0000" cy="100.2301" r="3.2" fill="#111"/>
+  <circle id="z_axis_minus_surface_point" cx="350.0000" cy="599.7699" r="3.2" fill="#111"/>
+  <circle id="origin" cx="350.0000" cy="350.0000" r="3.2" fill="#111"/>
+</g>
+</svg>

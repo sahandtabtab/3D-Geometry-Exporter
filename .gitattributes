@@ -1,0 +1,4 @@
+# Preserve the original bytes of examples and test fixtures.
+/*.ipynb -text
+/simple_sphere.svg -text
+/sphere_diagram.svg -text

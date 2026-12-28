@@ -1,0 +1,8 @@
+/.work/
+/build/
+/dist/
+*.settings.xml
+*.settings.xml.*.tmp
+__pycache__/
+.ipynb_checkpoints/
+/Agents.MD
